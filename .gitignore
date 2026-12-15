@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+.dotnet-home/
+TestResults/
+artifacts/
+dist/
+Data/
+tests/Samples/Office/Converted/

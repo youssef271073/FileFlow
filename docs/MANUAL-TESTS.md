@@ -1,0 +1,29 @@
+# Phase 1 manual test checklist
+
+- [ ] Launch on Windows 10 x64 and Windows 11 x64
+- [ ] Confirm seven zones appear without taskbar buttons, including one unified Office & PDF zone
+- [ ] Drag and resize zones at minimum and maximum bounds
+- [ ] Drag supported and unsupported files from Explorer and verify feedback
+- [ ] Drop multiple supported files and confirm the count
+- [ ] Close a zone and confirm the app stays in the tray
+- [ ] Exercise tray Show All, Hide All, Settings, and Exit
+- [ ] Restart and confirm position/size persistence
+- [ ] Switch theme and adjust opacity
+- [ ] Run from USB with `portable.mode` and verify the local `Data` folder
+- [ ] Measure idle CPU, private working set, startup time, and repeated show/hide behavior in Release
+- [ ] Drop PNG/JPEG/BMP/TIFF files onto each supported image zone and inspect decoded output
+- [ ] Try best-quality and JPEG target-size modes
+- [ ] Verify Ask Every Time, Same Folder, and Custom Folder output behavior
+- [ ] Cancel a batch during conversion and verify source files remain untouched
+- [ ] Verify WEBP/PDF/video/audio show a clear unavailable-engine explanation
+- [ ] Move the entire portable folder to another local directory and launch it
+- [ ] Confirm `Data/settings.json` is created beside the portable executable
+- [ ] With Microsoft Office installed, drop DOC/DOCX, PPT/PPTX, and XLS/XLSX samples on every Office zone
+- [ ] Verify the Office & PDF picker shows only compatible actions for the dropped file type
+- [ ] Verify Word/PowerPoint/Excel start only after Convert is pressed and exit after conversion
+- [ ] Inspect generated PDFs for fonts, tables, images, page breaks, and slide geometry
+- [ ] Verify PowerPoint image export creates an output folder containing one valid PNG/JPG per slide
+- [ ] Select Microsoft Office, LibreOffice, and Auto in Settings and verify unavailable-engine guidance
+- [ ] Verify PDF-to-DOCX is disabled with a clear unattended-engine explanation
+- [ ] Test password-protected, corrupted, locked, macro-enabled, and read-only Office documents
+- [ ] Test Best Quality and target-size PDF export; confirm the actual size is reported and no exact-size promise is shown
